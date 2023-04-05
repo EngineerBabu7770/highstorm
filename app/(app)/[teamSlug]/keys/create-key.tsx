@@ -66,7 +66,7 @@ export const CreateKeyButton: React.FC<Props> = ({ teamId }) => {
               This key is only shown once and can not be recovered. Please store
               it somewhere safe.
             </DialogDescription>
-            <div className="flex items-center mt-8 justify-between gap-4 bg-neutral-100 rounded px-2 py-1">
+            <div className="flex items-center justify-between px-2 py-1 mt-8 rounded gap-4 bg-neutral-100">
               <pre className="font-mono">{key}</pre>
               <CopyButton value={key!} />
             </div>

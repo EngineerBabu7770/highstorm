@@ -33,13 +33,13 @@ export default async function Page(props: { params: { teamSlug: string } }) {
         {team.apikeys.map((key) => (
           <li
             key={key.id}
-            className="flex items-center justify-between p-4 border border-neutral-200 rounded"
+            className="flex items-center justify-between p-4 border rounded border-neutral-200"
           >
             <div>
-              <span className=" bg-neutral-50 border border-neutral-200 rounded font-mono px-2 py-1 text-sm min-w-max">
+              <span className="px-2 py-1 font-mono text-sm border rounded  bg-neutral-50 border-neutral-200 min-w-max">
                 api_XXXXXXXXXXXX{key.lastCharacters}
               </span>
-              <p className="text-neutral-500 text-xs mt-2 mx-1">
+              <p className="mx-1 mt-2 text-xs text-neutral-500">
                 Created on{" "}
                 <time dateTime={key.createdAt.toISOString()}>
                   {key.createdAt.toUTCString()}
@@ -51,7 +51,7 @@ export default async function Page(props: { params: { teamSlug: string } }) {
             {/* ">
                             <div className="px-4 py-4 sm:px-6">
                                 <div className="flex items-center justify-between">
-                                    <p className="truncate text-sm font-medium text-emerald-600">{key.name}</p>
+                                    <p className="text-sm font-medium truncate text-emerald-600">{key.name}</p>
                                    
                                 </div>
                                 <div className="mt-2 sm:flex sm:justify-between">
@@ -61,7 +61,7 @@ export default async function Page(props: { params: { teamSlug: string } }) {
                                         </pre>
 
                                     </div>
-                                    <div className="mt-2 flex items-center text-sm text-gray-500 sm:mt-0">
+                                    <div className="flex items-center mt-2 text-sm text-gray-500 sm:mt-0">
                                         <p>
                                             Created on <time dateTime={key.createdAt.toISOString()}>{key.createdAt.toUTCString()}</time>
                                         </p>
