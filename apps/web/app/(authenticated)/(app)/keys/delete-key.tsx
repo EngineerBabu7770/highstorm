@@ -30,7 +30,7 @@ export const DeleteKeyButton: React.FC<Props> = ({ keyId }) => {
   return (
     <>
       <Dialog>
-        <DialogTrigger className="flex items-center gap-1 text-zinc-600 dark:text-zinc-400">
+        <DialogTrigger className="flex items-center gap-1 text-zinc-600 dark:text-zinc-400 dark:hover:text-zinc-200 duration-200">
           <Trash className="w-3 h-3" />
           <span className="text-sm">Revoke</span>
         </DialogTrigger>
